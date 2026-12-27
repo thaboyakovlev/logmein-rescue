@@ -62,3 +62,4 @@ Set up unattended access on your own machines first and practice on your own PC 
 Logmein Rescue is a trademark of LogMeIn, Inc. Product behavior shifts between releases and licensing tiers, so check the current vendor documentation for the features your organization has.
 
 <!-- m:4c297eb36b -->
+
